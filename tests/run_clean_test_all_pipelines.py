@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Kịch bản Kiểm thử Sạch Độc lập cho cả 8 Pipeline trong MausBot Teacher Kit v1.3.0.
+Kịch bản Kiểm thử Sạch Độc lập cho cả 8 Pipeline trong MausBot Teacher Kit v1.3.1.
 Chạy trực tiếp bằng Python venv của installer.
 """
 import sys
@@ -25,7 +25,7 @@ def load_module_from_path(module_name, file_path):
 
 def run_all_tests():
     print("=" * 68)
-    print("  KIỂM THỬ SẠCH ĐỘC LẬP: MAUSBOT TEACHER KIT (8 PIPELINES v1.3.0)")
+    print("  KIỂM THỬ SẠCH ĐỘC LẬP: MAUSBOT TEACHER KIT (8 PIPELINES v1.3.1)")
     print("=" * 68)
     
     test_work_dir = REPO_ROOT / "tests" / "test_output"
@@ -280,9 +280,9 @@ Kế hoạch bài dạy Văn học nhân bản lớp 8.
         results["pipeline_05_interactive_materials"] = f"ERROR: {str(e)}"
 
     # -------------------------------------------------------------
-    # 6. KIỂM THỬ PIPELINE 6: ĐIỂM TIN & CHẤM ĐIỂM EDTECH
+    # 6. KIỂM THỬ PIPELINE 6: ĐIỂM TIN & CHẤM ĐIỂM EDTECH (1-CHẠM)
     # -------------------------------------------------------------
-    print("\n[TEST 6/8] Đang kiểm tra Pipeline 06: Điểm tin & Chấm điểm EdTech...")
+    print("\n[TEST 6/8] Đang kiểm tra Pipeline 06: Điểm tin & Chấm điểm EdTech (Xác nhận 1-chạm)...")
     try:
         rubric_file = REPO_ROOT / "pipelines" / "06_diem_tin_cong_cu_giao_vien" / "rubric_cham_diem.md"
         assert rubric_file.exists(), "Thiếu file rubric_cham_diem.md"
@@ -292,8 +292,14 @@ Kế hoạch bài dạy Văn học nhân bản lớp 8.
         assert "TUYỆT ĐỐI KHÔNG tự động cài đặt" in rubric_content, "Thiếu nguyên tắc an toàn không tự cài đặt"
         assert "DANH MỤC THAM CHIẾU 25 CÔNG CỤ EDTECH" in rubric_content, "Thiếu danh mục 25 công cụ EdTech tham chiếu"
         assert "MagicSchool" in rubric_content and "Diffit" in rubric_content and "NotebookLM" in rubric_content, "Thiếu các công cụ trọng tâm trong danh mục"
+        assert "xác nhận dạng 1-chạm duy nhất" in rubric_content or "Xác nhận 1-chạm" in rubric_content, "Thiếu cơ chế xác nhận 1-chạm trong Rubric"
 
-        print(f"  -> PASS: Đã xác thực Rubric 10 điểm cố định, nguyên tắc an toàn và danh mục 25 công cụ EdTech.")
+        skill_file = REPO_ROOT / "skills" / "xtd-edtech-scout" / "SKILL.md"
+        assert skill_file.exists(), "Thiếu file skills/xtd-edtech-scout/SKILL.md"
+        skill_content = skill_file.read_text(encoding="utf-8")
+        assert "xác nhận dạng 1-chạm duy nhất" in skill_content, "Thiếu cơ chế xác nhận 1-chạm trong SKILL.md"
+
+        print(f"  -> PASS: Đã xác thực Rubric 10 điểm cố định, cơ chế xác nhận 1-chạm tối giản, và danh mục 25 công cụ EdTech.")
         results["pipeline_06_edtech_scout"] = "PASS"
     except Exception as e:
         print(f"  -> ERROR: {e}")

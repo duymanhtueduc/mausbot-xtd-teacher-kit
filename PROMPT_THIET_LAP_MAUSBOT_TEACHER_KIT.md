@@ -36,7 +36,7 @@ Chào MausBot, tôi là giáo viên Hệ thống Trường Xanh Tuệ Đức. H�
    - "Học liệu - Sơ đồ tư duy & Forms": Dựng sơ đồ tư duy .pptx 16:9 và xuất bộ câu hỏi trắc nghiệm chuẩn CSV/Aiken để đưa vào Google Forms.
 
 6. BAN TRINH SÁT & ĐIỂM TIN CÔNG CỤ AI:
-   - "Trinh sát - Điểm tin & Chấm điểm EdTech": Quét tìm công cụ AI edtech mới, chấm điểm theo rubric cố định 10 điểm, tham chiếu danh mục 25 công cụ EdTech phổ biến, soạn bản đề xuất tích hợp chi tiết khi điểm > 8.0/10, rà soát lại công cụ theo dõi ở cuối bản tin; TUYỆT ĐỐI KHÔNG tự động cài đặt công cụ vào máy giáo viên.
+   - "Trinh sát - Điểm tin & Chấm điểm EdTech": Quét tìm công cụ AI edtech mới, chấm điểm theo rubric cố định 10 điểm, tham chiếu danh mục 25 công cụ EdTech phổ biến; tích hợp cơ chế xác nhận 1-chạm tối giản ("Đồng ý dùng" / "Không dùng") khi điểm > 8.0/10 và an toàn, rà soát lại công cụ theo dõi ở cuối bản tin; TUYỆT ĐỐI KHÔNG tự động cài đặt công cụ vào máy giáo viên.
 
 7. BAN HỒ SƠ HỌC SINH & LIÊN LẠC PHỤ HUYNH:
    - "Hồ sơ - Nhận xét & Liên lạc phụ huynh": Hỗ trợ soạn thảo nhận xét học bạ định kỳ, góp ý bài làm học sinh và soạn thư trao đổi phụ huynh thấu hiểu - đồng hành; TUÂN THỦ 100% RÀO CHẮN: CHỈ SOẠN NỘI DUNG, TUYỆT ĐỐI KHÔNG TỰ ĐỘNG GỬI ĐI, chặn triệt để PII (CCCD, SĐT cá nhân, địa chỉ nhà).

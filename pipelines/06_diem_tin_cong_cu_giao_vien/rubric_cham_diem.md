@@ -1,10 +1,11 @@
 # RUBRIC CHẤM ĐIỂM CỐ ĐỊNH: ĐÁNH GIÁ CÔNG CỤ AI / EDTECH DÀNH CHO GIÁO VIÊN
 *(Hệ thống Trường Xanh Tuệ Đức — Thang điểm 10.0 chuẩn hóa)*
 
-> **Nguyên tắc an toàn (Quy chuẩn kho công khai):** 
+> **Nguyên tắc an toàn & Cơ chế xác nhận 1-chạm (Quy chuẩn kho công khai):** 
 > - Rubric này được sử dụng cố định cho mọi lượt quét tự động. AI tuyệt đối KHÔNG tự ý thay đổi thang điểm hay tiêu chí.
-> - Dù công cụ đạt điểm cao (> 8.0/10), hệ thống **TUYỆT ĐỐI KHÔNG tự động cài đặt hay can thiệp vào máy tính giáo viên**. 
-> - Hệ thống **CHỈ SOẠN BẢN ĐỀ XUẤT TÍCH HỢP** (gồm tên, tính năng, điểm số, rủi ro và cách dùng) để thầy cô hoặc tổ CNTT nhà trường xem xét và tự quyết định.
+> - Dù công cụ đạt điểm cao (> 8.0/10), hệ thống **TUYỆT ĐỐI KHÔNG tự động cài đặt, tự tạo tài khoản hay tự cấp quyền truy cập dữ liệu học sinh thay giáo viên**.
+> - **Cơ chế xác nhận 1-chạm tối giản:** Khi công cụ đạt > 8.0 điểm và không có cờ đỏ an toàn (không vi phạm PII, không lỗ hổng bảo mật, không chi phí ẩn), hệ thống lập tức trình ra một xác nhận dạng 1-chạm duy nhất ("Đồng ý dùng" / "Không dùng") ngay trong bản đề xuất — không yêu cầu đọc tài liệu kỹ thuật dài dòng, không có quy trình phê duyệt nhiều bước phức tạp.
+> - Chỉ sau khi giáo viên bấm "Đồng ý dùng", hệ thống mới cung cấp các bước hướng dẫn 1-chạm để giáo viên tự kích hoạt và kết nối an toàn.
 
 ---
 
@@ -51,7 +52,7 @@ Công cụ phải giải quyết trực tiếp ít nhất một trong các nhóm
 
 | Tổng điểm | Xếp loại | Hành động của MausBot |
 | :---: | :---: | :--- |
-| **> 8.0 / 10** | **ĐẠT CHUẨN CAO** | **Soạn bản Đề xuất tích hợp chi tiết**: Gửi báo cáo ngắn kèm audio Telegram, nêu rõ giá trị đem lại, rủi ro và các bước giáo viên tự đưa vào sử dụng. |
+| **> 8.0 / 10** | **ĐẠT CHUẨN CAO** | **Soạn bản Đề xuất tích hợp kèm Nút bấm Xác nhận 1-chạm**: Gửi báo cáo ngắn gọn kèm audio Telegram, trình nút bấm 1-chạm ("Đồng ý dùng" / "Không dùng"). Khi giáo viên bấm "Đồng ý dùng", cung cấp sẵn hướng dẫn 1-chạm để giáo viên tự kích hoạt. Tuyệt đối không tự động cài đặt hay nạp dữ liệu thay giáo viên. |
 | **5.0 — 8.0 / 10** | **THEO DÕI** | Đưa vào danh sách "Công cụ chờ nâng cấp". Chỉ liệt kê ngắn 1 dòng trong bản tin, không đề xuất tích hợp. |
 | **< 5.0 / 10** | **KHÔNG ĐẠT** | Loại bỏ khỏi bản tin để tránh làm loãng thông tin của thầy cô. |
 
@@ -108,4 +109,4 @@ Công cụ phải giải quyết trực tiếp ít nhất một trong các nhóm
 - **Tiêu chí 3 (An toàn dữ liệu):** `1.5 / 2.0` (Không bắt buộc nạp thông tin học sinh, chạy tài liệu công khai).
 - **Tiêu chí 4 (Ngữ cảnh Việt Nam):** `1.5 / 2.0` (Hỗ trợ tiếng Việt tương đối mượt, có thể xuất sang Google Docs/Forms).
 - **Tiêu chí 5 (Ổn định):** `1.0 / 1.0` (Chạy trên web mượt mà, dễ dùng).
-- **TỔNG ĐIỂM:** **8.5 / 10.0** ➔ **ĐẠT CHUẨN CAO (Soạn bản đề xuất tích hợp để Thầy Cô tham khảo)**.
+- **TỔNG ĐIỂM:** **8.5 / 10.0** ➔ **ĐẠT CHUẨN CAO (Trình xác nhận 1-chạm "Đồng ý dùng" / "Không dùng" để Thầy Cô quyết định nhanh)**.

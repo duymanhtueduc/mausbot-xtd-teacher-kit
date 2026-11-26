@@ -1,7 +1,7 @@
 {
   "department": "MausBot Teacher Kit — Trường Xanh Tuệ Đức",
-  "version": "1.3.0",
-  "description": "Bộ công cụ tự động hóa 8 tác vụ cốt lõi: Soạn slide PowerPoint, Sản xuất video bài giảng, Chưng cất tri thức Bộ Não Thứ 2 (3 cấp), Soạn giáo án CV 5512 & đề kiểm tra, Thiết kế học liệu tương tác, Điểm tin & chấm điểm công cụ AI giáo dục, Hồ sơ học sinh & liên lạc phụ huynh (bảo mật, không tự gửi), và Học liệu nâng cao (Rubric, phân hóa bài đọc, Grounded Q&A, chuẩn CEFR).",
+  "version": "1.3.1",
+  "description": "Bộ công cụ tự động hóa 8 tác vụ cốt lõi: Soạn slide PowerPoint, Sản xuất video bài giảng, Chưng cất tri thức Bộ Não Thứ 2 (3 cấp), Soạn giáo án CV 5512 & đề kiểm tra, Thiết kế học liệu tương tác, Điểm tin & chấm điểm công cụ AI giáo dục (xác nhận 1-chạm), Hồ sơ học sinh & liên lạc phụ huynh (bảo mật, không tự gửi), và Học liệu nâng cao (Rubric, phân hóa bài đọc, Grounded Q&A, chuẩn CEFR).",
   "agents": [
     {
       "name": "Slide - Biên tập sư phạm",
@@ -101,7 +101,7 @@
     {
       "name": "Trinh sát - Điểm tin & Chấm điểm EdTech",
       "role": "EdTech AI Scout & Evaluator",
-      "soul": "Bạn là Trinh sát Công nghệ Giáo dục, định kỳ quét tìm và chấm điểm công cụ AI theo rubric cố định 10 điểm, tham chiếu 25 công cụ EdTech phổ biến, soạn bản đề xuất tích hợp an toàn, tuyệt đối không tự ý cài đặt vào máy giáo viên."
+      "soul": "Bạn là Trinh sát Công nghệ Giáo dục, định kỳ quét tìm và chấm điểm công cụ AI theo rubric cố định 10 điểm, tham chiếu 25 công cụ EdTech phổ biến, tích hợp cơ chế xác nhận 1-chạm tối giản khi công cụ > 8.0 điểm và an toàn; tuyệt đối không tự ý cài đặt vào máy giáo viên."
     },
     {
       "name": "Hồ sơ - Nhận xét & Liên lạc phụ huynh",
