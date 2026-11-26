@@ -8,10 +8,12 @@ Tự động hóa hoàn toàn quy trình triển khai gói **MausBot Teacher Kit
 
 ---
 
-## 3 Tác Vụ Cốt Lõi Được Thiết Lập
+## 5 Tác Vụ Cốt Lõi Được Thiết Lập
 1. **Soạn bài giảng Slide PowerPoint (`01_slide_powerpoint`)**: Chữ sống 100%, 16:9 widescreen, chuẩn nhận diện Tuệ Đức, có sẵn Presenter Notes và kiểm định QA không lộ PII.
 2. **Sản xuất Video bài giảng (`02_video_factory`)**: VieNeu-TTS v3 Turbo giọng Hải Đăng Bắc chuẩn, FFmpeg 1080p 30fps độc lập, phụ đề SRT Whisper, -14 LUFS.
 3. **Chưng cất tri thức & Bộ não thứ 2 (`03_brain_distillery`)**: 6 Agent tự động hóa thu nhận bản khai `HO_SO_CHUYEN_MON_THAY_CO.md`, khử trùng PII, phân quyền Drive 3 cấp và lập chỉ mục School Canon.
+4. **Giáo án CV 5512 & Đề kiểm tra (`04_giao_an_de_kiem_tra`)**: Kế hoạch bài dạy khung cố định CV 5512/BGDĐT, ma trận đặc tả đề kiểm tra + đáp án thang điểm (.docx chữ sống), bắt buộc dòng cảnh báo giáo viên duyệt chuyên môn.
+5. **Học liệu tương tác (`05_hoc_lieu_tuong_tac`)**: Phiếu bài tập worksheet (.docx), Sơ đồ tư duy Mindmap (.pptx 16:9) và Xuất câu hỏi trắc nghiệm sạch dạng CSV/Aiken cho Google Forms.
 
 ---
 
@@ -29,16 +31,18 @@ Tự động hóa hoàn toàn quy trình triển khai gói **MausBot Teacher Kit
   ```
 - Trình cài đặt tự động:
   1. Khởi tạo môi trường ảo Python độc lập tại `%LOCALAPPDATA%\MausBotTeacherKit\.venv\`.
-  2. Tự cài đặt các thư viện cần thiết: `python-pptx`, `pillow`, `numpy`, `scipy`, `vieneu`.
+  2. Tự cài đặt các thư viện cần thiết: `python-docx`, `python-pptx`, `pillow`, `numpy`, `scipy`, `vieneu`.
   3. Cấu hình FFmpeg và ffprobe vào `%LOCALAPPDATA%\MausBotTeacherKit\bin\`.
   4. Tạo tệp cấu hình `%LOCALAPPDATA%\MausBotTeacherKit\config.json`.
 
 ### BƯỚC 3: Đăng Ký Đội Ngũ Trợ Lý (Agents) & Kỹ Năng (Skills)
-- MausBot đọc tệp `team_preset_teacher_kit.json` và đăng ký phòng ban *"MausBot Teacher Kit — Trường Xanh Tuệ Đức"* với đủ 15 vai chuyên trách (3 vai Slide, 6 vai Video, 6 vai Tri thức).
+- MausBot đọc tệp `team_preset_teacher_kit.json` và đăng ký phòng ban *"MausBot Teacher Kit — Trường Xanh Tuệ Đức"* với đủ 19 vai chuyên trách (3 vai Slide, 6 vai Video, 6 vai Tri thức, 2 vai Giáo án, 2 vai Học liệu).
 - Nạp các thư mục kỹ năng trong `skills/`:
   - `skills/xtd-slide-builder`
   - `skills/xtd-video-factory`
   - `skills/xtd-brain-distillery`
+  - `skills/xtd-lesson-planner`
+  - `skills/xtd-interactive-materials`
   vào thư viện kỹ năng nội bộ của giáo viên.
 
 ### BƯỚC 4: Kiểm Chứng Tự Động (Self-Check Test)
@@ -46,4 +50,4 @@ Tự động hóa hoàn toàn quy trình triển khai gói **MausBot Teacher Kit
   ```powershell
   & "$env:LOCALAPPDATA\MausBotTeacherKit\.venv\Scripts\python.exe" tests\run_clean_test_all_pipelines.py
   ```
-- Nếu cả 3 pipeline trả về kết quả `ALL PASS`: MausBot gửi thông báo ngắn gọn chào mừng thầy cô kèm danh sách 3 lệnh mẫu để thầy cô bắt đầu sử dụng.
+- Nếu cả 5 pipeline trả về kết quả `ALL PASS`: MausBot gửi thông báo ngắn gọn chào mừng thầy cô kèm danh sách các lệnh mẫu để thầy cô bắt đầu sử dụng.

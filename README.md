@@ -1,9 +1,11 @@
 # MausBot Teacher Kit — Trường Xanh Tuệ Đức
 
-**MausBot Teacher Kit** là bộ giải pháp tự động hóa toàn diện dành cho Giáo viên và Cán bộ Quản lý Hệ thống Trường Xanh Tuệ Đức, tích hợp 3 tác vụ cốt lõi:
-1. **Soạn bài giảng Slide PowerPoint**: 100% chữ sống, chuẩn 16:9 widescreen, nhận diện Tuệ Đức, có sẵn Presenter Notes và kiểm định QA không lộ PII.
-2. **Sản xuất Video bài giảng tự động**: VieNeu-TTS v3 Turbo giọng Hải Đăng Bắc chuẩn, FFmpeg 1080p 30fps, Whisper ASR phụ đề SRT, -14 LUFS.
-3. **Chưng cất tri thức & Bộ não thứ 2 (3 cấp)**: 6 Agent thu nhận, chuẩn hóa, thẩm định, phân quyền Drive 3 cấp (Cá nhân, Tổ bộ môn, Toàn trường) và lập chỉ mục School Canon.
+**MausBot Teacher Kit** là bộ giải pháp tự động hóa toàn diện dành cho Giáo viên và Cán bộ Quản lý Hệ thống Trường Xanh Tuệ Đức, tích hợp 5 tác vụ cốt lõi:
+1. **Soạn bài giảng Slide PowerPoint (`01_slide_powerpoint`)**: 100% chữ sống, chuẩn 16:9 widescreen, nhận diện Tuệ Đức, có sẵn Presenter Notes và kiểm định QA không lộ PII.
+2. **Sản xuất Video bài giảng tự động (`02_video_factory`)**: VieNeu-TTS v3 Turbo giọng Hải Đăng Bắc chuẩn, FFmpeg 1080p 30fps, Whisper ASR phụ đề SRT, -14 LUFS.
+3. **Chưng cất tri thức & Bộ não thứ 2 (`03_brain_distillery`)**: 6 Agent thu nhận, chuẩn hóa, thẩm định, phân quyền Drive 3 cấp (Cá nhân, Tổ bộ môn, Toàn trường) và lập chỉ mục School Canon.
+4. **Giáo án CV 5512 & Đề kiểm tra (`04_giao_an_de_kiem_tra`)**: Kế hoạch bài dạy đúng khung cố định Công văn 5512/BGDĐT, ma trận đặc tả đề kiểm tra + đáp án thang điểm (.docx chữ sống), bắt buộc dòng cảnh báo giáo viên duyệt chuyên môn.
+5. **Học liệu tương tác (`05_hoc_lieu_tuong_tac`)**: Phiếu bài tập worksheet (.docx), Sơ đồ tư duy Mindmap (.pptx 16:9) và Xuất câu hỏi trắc nghiệm sạch dạng CSV/Aiken cho Google Forms.
 
 ---
 
@@ -24,19 +26,23 @@ mausbot-xtd-teacher-kit/
 ├── README.md                                    # Hướng dẫn tổng quan
 ├── HUONG_DAN_MAUSBOT_CAI_DAT_TU_DONG.md         # Bản đặc tả cho MausBot tự cài đặt A-Z
 ├── PROMPT_THIET_LAP_MAUSBOT_TEACHER_KIT.md      # Prompt 1 lần kích hoạt đội ngũ trợ lý
-├── team_preset_teacher_kit.json                 # Định nghĩa 15 vai chuyên trách của đội ngũ
+├── team_preset_teacher_kit.json                 # Định nghĩa 19 vai chuyên trách của đội ngũ
 ├── install.ps1                                  # Script cài đặt độc lập vào %LOCALAPPDATA%
 ├── install.cmd                                  # File kích hoạt 1 chạm cho giáo viên
 ├── pipelines/
 │   ├── 01_slide_powerpoint/                     # Pipeline Soạn slide bài giảng PowerPoint
 │   ├── 02_video_factory/                        # Pipeline Sản xuất video bài giảng tự động
-│   └── 03_brain_distillery/                     # Pipeline Chưng cất tri thức Bộ não thứ 2 (3 cấp)
+│   ├── 03_brain_distillery/                     # Pipeline Chưng cất tri thức Bộ não thứ 2 (3 cấp)
+│   ├── 04_giao_an_de_kiem_tra/                  # Pipeline Soạn giáo án CV 5512 & Đề kiểm tra
+│   └── 05_hoc_lieu_tuong_tac/                   # Pipeline Thiết kế học liệu tương tác
 ├── skills/                                      # Bộ Skill cho OpenMausBot
 │   ├── xtd-slide-builder/
 │   ├── xtd-video-factory/
-│   └── xtd-brain-distillery/
+│   ├── xtd-brain-distillery/
+│   ├── xtd-lesson-planner/
+│   └── xtd-interactive-materials/
 └── tests/
-    └── run_clean_test_all_pipelines.py          # Kiểm thử tự động độc lập 3 pipeline
+    └── run_clean_test_all_pipelines.py          # Kiểm thử tự động độc lập 5 pipeline
 ```
 
 ---
@@ -44,3 +50,4 @@ mausbot-xtd-teacher-kit/
 ## Bản quyền & Bảo mật Dữ liệu
 - Phát triển cho Hệ thống Trường Xanh Tuệ Đức theo triết lý **"Build to Own"**.
 - Chạy 100% offline trên máy tính hoặc mạng nội bộ trường, không phụ thuộc các API dịch vụ trả phí của bên thứ ba, bảo vệ an toàn dữ liệu và quyền riêng tư của học sinh.
+- Tuyệt đối không tích hợp các hệ thống đóng không có API (SMAS, VnEdu).

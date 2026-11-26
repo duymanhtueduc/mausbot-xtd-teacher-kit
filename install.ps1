@@ -12,7 +12,7 @@ $logFile = Join-Path $installDir "install.log"
 
 Write-Host "==========================================================" -ForegroundColor Cyan
 Write-Host "  MAUSBOT TEACHER KIT — TRƯỜNG XANH TUỆ ĐỨC" -ForegroundColor Green
-Write-Host "  Tự động cài đặt & cấu hình 3 Pipeline A-Z" -ForegroundColor Cyan
+Write-Host "  Tự động cài đặt & cấu hình 5 Pipeline A-Z" -ForegroundColor Cyan
 Write-Host "==========================================================" -ForegroundColor Cyan
 Write-Host "Thư mục cài đặt: $installDir" -ForegroundColor Yellow
 
@@ -42,10 +42,10 @@ if (-not (Test-Path (Join-Path $venvDir "Scripts\python.exe"))) {
 $venvPython = Join-Path $venvDir "Scripts\python.exe"
 $venvPip = Join-Path $venvDir "Scripts\pip.exe"
 
-# 3. Cài đặt các thư viện lõi cho cả 3 Pipeline
-Write-Host "`n[3/5] Cài đặt các thư viện Python: python-pptx, pillow, numpy, scipy, vieneu..." -ForegroundColor Yellow
+# 3. Cài đặt các thư viện lõi cho cả 5 Pipeline
+Write-Host "`n[3/5] Cài đặt các thư viện Python: python-docx, python-pptx, pillow, numpy, scipy, vieneu..." -ForegroundColor Yellow
 & $venvPython -m pip install --upgrade pip
-& $venvPip install python-pptx pillow numpy scipy vieneu
+& $venvPip install python-docx python-pptx pillow numpy scipy vieneu
 
 # 4. Kiểm tra hoặc sao chép FFmpeg / ffprobe
 Write-Host "`n[4/5] Kiểm tra công cụ FFmpeg & ffprobe..." -ForegroundColor Yellow
@@ -53,13 +53,11 @@ $targetFfmpeg = Join-Path $binDir "ffmpeg.exe"
 $targetFfprobe = Join-Path $binDir "ffprobe.exe"
 
 if (-not (Test-Path $targetFfmpeg)) {
-    # Kiểm tra trong PATH hệ thống hoặc các thư mục chuẩn
     $foundFfmpeg = Get-Command ffmpeg -ErrorAction SilentlyContinue
     if ($foundFfmpeg) {
         Copy-Item $foundFfmpeg.Source $targetFfmpeg -Force
         Write-Host "Đã sao chép FFmpeg từ hệ thống vào: $targetFfmpeg" -ForegroundColor Green
     } else {
-        # Fallback kiểm tra các thư mục LocalAppData sẵn có
         $fallbackFfmpeg = Join-Path $env:LOCALAPPDATA "MausBotVideoFactory\bin\ffmpeg.exe"
         if (Test-Path $fallbackFfmpeg) {
             Copy-Item $fallbackFfmpeg $targetFfmpeg -Force
@@ -85,6 +83,8 @@ $configData = @{
         slide = $true
         video = $true
         brain_distillery = $true
+        lesson_and_exam = $true
+        interactive_materials = $true
     }
     school_name = "Hệ thống Trường Xanh Tuệ Đức"
 } | ConvertTo-Json -Depth 4

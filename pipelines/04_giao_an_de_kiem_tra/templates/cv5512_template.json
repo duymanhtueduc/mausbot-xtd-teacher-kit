@@ -1,0 +1,60 @@
+{
+  "standard": "Cong_Van_5512_BGDDT",
+  "organization": "Trường Xanh Tuệ Đức",
+  "disclaimer": "LƯU Ý QUAN TRỌNG: Cần giáo viên duyệt lại nội dung chuyên môn trước khi dùng.",
+  "sections": [
+    {
+      "id": "I",
+      "title": "I. MỤC TIÊU BÀI HỌC",
+      "subsections": [
+        "1. Kiến thức",
+        "2. Năng lực (Năng lực chung & Năng lực đặc thù môn học)",
+        "3. Phẩm chất (Đạo đức - Trí tuệ - Nghị lực theo 3 Gốc Rễ Tuệ Đức)"
+      ]
+    },
+    {
+      "id": "II",
+      "title": "II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU",
+      "subsections": [
+        "1. Thiết bị và học liệu của giáo viên",
+        "2. Học liệu và đồ dùng học tập của học sinh"
+      ]
+    },
+    {
+      "id": "III",
+      "title": "III. TIẾN TRÌNH DẠY HỌC",
+      "activities": [
+        {
+          "name": "Hoạt động 1: Xác định vấn đề / Khởi động (Mở đầu)",
+          "steps": ["a) Mục tiêu", "b) Nội dung", "c) Sản phẩm", "d) Tổ chức thực hiện"]
+        },
+        {
+          "name": "Hoạt động 2: Hình thành kiến thức mới (Khám phá)",
+          "steps": ["a) Mục tiêu", "b) Nội dung", "c) Sản phẩm", "d) Tổ chức thực hiện (Quan sát - Phân tích - Đúc kết)"]
+        },
+        {
+          "name": "Hoạt động 3: Luyện tập (Thực hành)",
+          "steps": ["a) Mục tiêu", "b) Nội dung", "c) Sản phẩm", "d) Tổ chức thực hiện"]
+        },
+        {
+          "name": "Hoạt động 4: Vận dụng (Mở rộng & Chuyển hóa đời sống)",
+          "steps": ["a) Mục tiêu", "b) Nội dung", "c) Sản phẩm", "d) Tổ chức thực hiện"]
+        }
+      ]
+    },
+    {
+      "id": "IV",
+      "title": "IV. PHỤ LỤC & ĐIỀU CHỈNH SAU BÀI DẠY",
+      "subsections": [
+        "1. Phiếu học tập đính kèm",
+        "2. Ghi chú và rút kinh nghiệm chuyên môn của giáo viên"
+      ]
+    }
+  ],
+  "exam_matrix_levels": [
+    {"level": "Nhận biết", "default_weight": "40%"},
+    {"level": "Thông hiểu", "default_weight": "30%"},
+    {"level": "Vận dụng", "default_weight": "20%"},
+    {"level": "Vận dụng cao", "default_weight": "10%"}
+  ]
+}
