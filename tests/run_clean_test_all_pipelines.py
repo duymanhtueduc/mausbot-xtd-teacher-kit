@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Kịch bản Kiểm thử Sạch Độc lập cho cả 5 Pipeline trong MausBot Teacher Kit.
+Kịch bản Kiểm thử Sạch Độc lập cho cả 8 Pipeline trong MausBot Teacher Kit v1.3.0.
 Chạy trực tiếp bằng Python venv của installer.
 """
 import sys
@@ -24,9 +24,9 @@ def load_module_from_path(module_name, file_path):
     return mod
 
 def run_all_tests():
-    print("=" * 65)
-    print("  KIỂM THỬ SẠCH ĐỘC LẬP: MAUSBOT TEACHER KIT (5 PIPELINES)")
-    print("=" * 65)
+    print("=" * 68)
+    print("  KIỂM THỬ SẠCH ĐỘC LẬP: MAUSBOT TEACHER KIT (8 PIPELINES v1.3.0)")
+    print("=" * 68)
     
     test_work_dir = REPO_ROOT / "tests" / "test_output"
     if test_work_dir.exists():
@@ -38,7 +38,7 @@ def run_all_tests():
     # -------------------------------------------------------------
     # 1. KIỂM THỬ PIPELINE 1: SLIDE POWERPOINT
     # -------------------------------------------------------------
-    print("\n[TEST 1/5] Đang kiểm tra Pipeline Soạn Slide PowerPoint...")
+    print("\n[TEST 1/8] Đang kiểm tra Pipeline 01: Soạn Slide PowerPoint...")
     try:
         mod_gen = load_module_from_path("slide_gen", REPO_ROOT / "pipelines" / "01_slide_powerpoint" / "generator.py")
         mod_qa = load_module_from_path("slide_qa", REPO_ROOT / "pipelines" / "01_slide_powerpoint" / "qa_verifier.py")
@@ -91,7 +91,7 @@ def run_all_tests():
     # -------------------------------------------------------------
     # 2. KIỂM THỬ PIPELINE 2: VIDEO FACTORY
     # -------------------------------------------------------------
-    print("\n[TEST 2/5] Đang kiểm tra Pipeline Sản xuất Video Bài giảng...")
+    print("\n[TEST 2/8] Đang kiểm tra Pipeline 02: Sản xuất Video Bài giảng...")
     try:
         mod_orch = load_module_from_path("video_orch", REPO_ROOT / "pipelines" / "02_video_factory" / "core" / "orchestrator.py")
         mod_vqa = load_module_from_path("video_qa", REPO_ROOT / "pipelines" / "02_video_factory" / "core" / "qa_verifier.py")
@@ -114,7 +114,7 @@ def run_all_tests():
     # -------------------------------------------------------------
     # 3. KIỂM THỬ PIPELINE 3: CHƯNG CẤT TRI THỨC (6 AGENTS)
     # -------------------------------------------------------------
-    print("\n[TEST 3/5] Đang kiểm tra Pipeline Chưng cất Tri thức 3 Cấp (6 Agents)...")
+    print("\n[TEST 3/8] Đang kiểm tra Pipeline 03: Chưng cất Tri thức 3 Cấp (6 Agents)...")
     try:
         mod_orch = load_module_from_path("dist_orch", REPO_ROOT / "pipelines" / "03_brain_distillery" / "core" / "orchestrator.py")
         mod_dist = load_module_from_path("dist_pers", REPO_ROOT / "pipelines" / "03_brain_distillery" / "core" / "personal_distiller.py")
@@ -178,7 +178,7 @@ Kế hoạch bài dạy Văn học nhân bản lớp 8.
     # -------------------------------------------------------------
     # 4. KIỂM THỬ PIPELINE 4: GIÁO ÁN CV 5512 & ĐỀ KIỂM TRA
     # -------------------------------------------------------------
-    print("\n[TEST 4/5] Đang kiểm tra Pipeline Giáo án CV 5512 & Đề kiểm tra...")
+    print("\n[TEST 4/8] Đang kiểm tra Pipeline 04: Giáo án CV 5512 & Đề kiểm tra...")
     try:
         mod_lp = load_module_from_path("lp_builder", REPO_ROOT / "pipelines" / "04_giao_an_de_kiem_tra" / "core" / "lesson_plan_builder.py")
         mod_ex = load_module_from_path("exam_builder", REPO_ROOT / "pipelines" / "04_giao_an_de_kiem_tra" / "core" / "exam_builder.py")
@@ -219,7 +219,7 @@ Kế hoạch bài dạy Văn học nhân bản lớp 8.
     # -------------------------------------------------------------
     # 5. KIỂM THỬ PIPELINE 5: HỌC LIỆU TƯƠNG TÁC
     # -------------------------------------------------------------
-    print("\n[TEST 5/5] Đang kiểm tra Pipeline Học liệu Tương tác...")
+    print("\n[TEST 5/8] Đang kiểm tra Pipeline 05: Học liệu Tương tác...")
     try:
         mod_ws = load_module_from_path("ws_builder", REPO_ROOT / "pipelines" / "05_hoc_lieu_tuong_tac" / "core" / "worksheet_builder.py")
         mod_mm = load_module_from_path("mm_builder", REPO_ROOT / "pipelines" / "05_hoc_lieu_tuong_tac" / "core" / "mindmap_builder.py")
@@ -280,15 +280,126 @@ Kế hoạch bài dạy Văn học nhân bản lớp 8.
         results["pipeline_05_interactive_materials"] = f"ERROR: {str(e)}"
 
     # -------------------------------------------------------------
+    # 6. KIỂM THỬ PIPELINE 6: ĐIỂM TIN & CHẤM ĐIỂM EDTECH
+    # -------------------------------------------------------------
+    print("\n[TEST 6/8] Đang kiểm tra Pipeline 06: Điểm tin & Chấm điểm EdTech...")
+    try:
+        rubric_file = REPO_ROOT / "pipelines" / "06_diem_tin_cong_cu_giao_vien" / "rubric_cham_diem.md"
+        assert rubric_file.exists(), "Thiếu file rubric_cham_diem.md"
+        rubric_content = rubric_file.read_text(encoding="utf-8")
+
+        assert "RUBRIC CHẤM ĐIỂM CỐ ĐỊNH" in rubric_content, "Tiêu đề Rubric không khớp"
+        assert "TUYỆT ĐỐI KHÔNG tự động cài đặt" in rubric_content, "Thiếu nguyên tắc an toàn không tự cài đặt"
+        assert "DANH MỤC THAM CHIẾU 25 CÔNG CỤ EDTECH" in rubric_content, "Thiếu danh mục 25 công cụ EdTech tham chiếu"
+        assert "MagicSchool" in rubric_content and "Diffit" in rubric_content and "NotebookLM" in rubric_content, "Thiếu các công cụ trọng tâm trong danh mục"
+
+        print(f"  -> PASS: Đã xác thực Rubric 10 điểm cố định, nguyên tắc an toàn và danh mục 25 công cụ EdTech.")
+        results["pipeline_06_edtech_scout"] = "PASS"
+    except Exception as e:
+        print(f"  -> ERROR: {e}")
+        results["pipeline_06_edtech_scout"] = f"ERROR: {str(e)}"
+
+    # -------------------------------------------------------------
+    # 7. KIỂM THỬ PIPELINE 7: HỒ SƠ HỌC SINH & LIÊN LẠC PHỤ HUYNH
+    # -------------------------------------------------------------
+    print("\n[TEST 7/8] Đang kiểm tra Pipeline 07: Hồ sơ học sinh & Liên lạc phụ huynh...")
+    try:
+        mod_comm = load_module_from_path("comm_builder", REPO_ROOT / "pipelines" / "07_ho_so_hoc_sinh_lien_lac_phu_huynh" / "core" / "comm_builder.py")
+        mod_commqa = load_module_from_path("comm_qa", REPO_ROOT / "pipelines" / "07_ho_so_hoc_sinh_lien_lac_phu_huynh" / "core" / "qa_verifier.py")
+
+        builder = mod_comm.StudentParentCommBuilder()
+        verifier = mod_commqa.StudentParentCommQAVerifier()
+
+        # Test tạo nhận xét học bạ
+        comment = builder.generate_report_card_comment(
+            student_ref="HS-TuDuc-01",
+            academic_notes="Chủ động tìm hiểu kiến thức mới, khả năng tư duy logic tốt",
+            behavior_notes="Lễ phép, hòa đồng, tích cực tham gia các hoạt động thiện nguyện",
+            roots_focus="Đạo đức và Trí tuệ"
+        )
+        qa_comment = verifier.verify_content(comment)
+        assert qa_comment["status"] == "PASS", f"Nhận xét học bạ không đạt: {qa_comment}"
+        assert qa_comment["has_mandatory_disclaimer"], "Thiếu dòng cảnh báo bắt buộc trong nhận xét học bạ"
+
+        # Test tạo thư phụ huynh
+        letter = builder.compose_parent_letter(
+            student_ref="Em N.V.A (Khối 7)",
+            context_reason="tiến bộ trong phong trào đọc sách và nề nếp sinh hoạt",
+            positive_highlights="Con hoàn thành tốt các bài tập rèn luyện nhân cách, kiên nhẫn chia sẻ với bạn",
+            collaboration_points="Quý phụ huynh duy trì cùng con đọc sách 20 phút mỗi tối tại nhà",
+            teacher_name="Thầy Nguyễn Văn An"
+        )
+        qa_letter = verifier.verify_content(letter)
+        assert qa_letter["status"] == "PASS", f"Thư phụ huynh không đạt: {qa_letter}"
+        assert "TUYỆT ĐỐI KHÔNG tự động gửi đi" in letter, "Thiếu dòng bắt buộc không tự gửi"
+
+        # Test rào chắn chống PII
+        bad_text = "Em A có số CCCD 001099887766 và SĐT bố 0988776655."
+        pii_found = builder.check_pii(bad_text)
+        assert len(pii_found) >= 2, f"Bộ lọc PII chưa phát hiện đủ: {pii_found}"
+        qa_bad = verifier.verify_content("TUYỆT ĐỐI KHÔNG tự động gửi đi\n" + bad_text)
+        assert qa_bad["status"] == "FAIL", "QA Verifier phải từ chối nội dung chứa PII nhạy cảm"
+
+        print(f"  -> PASS: Đã xác thực tạo nhận xét học bạ, thư phụ huynh, rào chắn không tự gửi và kiểm soát PII.")
+        results["pipeline_07_student_parent_comm"] = "PASS"
+    except Exception as e:
+        print(f"  -> ERROR: {e}")
+        results["pipeline_07_student_parent_comm"] = f"ERROR: {str(e)}"
+
+    # -------------------------------------------------------------
+    # 8. KIỂM THỬ PIPELINE 8: HỌC LIỆU NÂNG CAO & CHUẨN CEFR
+    # -------------------------------------------------------------
+    print("\n[TEST 8/8] Đang kiểm tra Pipeline 08: Học liệu nâng cao & Chuẩn CEFR...")
+    try:
+        mod_adv = load_module_from_path("adv_builder", REPO_ROOT / "pipelines" / "08_hoc_lieu_nang_cao" / "core" / "advanced_materials_builder.py")
+        mod_advqa = load_module_from_path("adv_qa", REPO_ROOT / "pipelines" / "08_hoc_lieu_nang_cao" / "core" / "qa_verifier.py")
+
+        builder = mod_adv.AdvancedMaterialsBuilder()
+        verifier = mod_advqa.AdvancedMaterialsQAVerifier()
+
+        # 1. Test Rubric (Analytic & Holistic)
+        analytic_rubric = builder.build_rubric("Thuyết trình Dự án Khoa học 7", rubric_type="analytic")
+        qa_rubric = verifier.verify_rubric(analytic_rubric)
+        assert qa_rubric["status"] == "PASS", f"Rubric analytic lỗi: {qa_rubric}"
+
+        holistic_rubric = builder.build_rubric("Đánh giá Hoạt động Trải nghiệm", rubric_type="holistic")
+        qa_holistic = verifier.verify_rubric(holistic_rubric)
+        assert qa_holistic["status"] == "PASS", f"Rubric holistic lỗi: {qa_holistic}"
+
+        # 2. Test Phân hóa độ khó văn bản (3 cấp độ)
+        diff_text = builder.differentiate_text("Quy luật nhân quả thể hiện rõ trong đời sống tự nhiên và xã hội loài người.")
+        qa_diff = verifier.verify_differentiated_text(diff_text)
+        assert qa_diff["status"] == "PASS", f"Phân hóa văn bản lỗi: {qa_diff}"
+
+        # 3. Test Grounded Q&A bám nguồn
+        context_doc = "Trường Xanh Tuệ Đức áp dụng phương pháp Kiến tạo gắn liền với 3 Gốc rễ: Đạo đức, Trí tuệ và Nghị lực."
+        answer = builder.answer_grounded_qa(context_doc, "Phương pháp giáo dục của trường là gì?")
+        qa_answer = verifier.verify_grounded_qa(answer)
+        assert qa_answer["status"] == "PASS", f"Grounded QA lỗi: {qa_answer}"
+
+        # 4. Test Bộ công cụ Tiếng Anh CEFR
+        cefr_doc = builder.generate_cefr_materials("Mindfulness and Nature", target_cefr="B1")
+        qa_cefr = verifier.verify_cefr_materials(cefr_doc, expected_level="B1")
+        assert qa_cefr["status"] == "PASS", f"Học liệu CEFR lỗi: {qa_cefr}"
+
+        print(f"  -> PASS: Đã xác thực Rubric đa dạng, phân hóa 3 mức, Grounded Q&A và học liệu chuẩn CEFR.")
+        results["pipeline_08_advanced_materials"] = "PASS"
+    except Exception as e:
+        print(f"  -> ERROR: {e}")
+        results["pipeline_08_advanced_materials"] = f"ERROR: {str(e)}"
+
+    # -------------------------------------------------------------
     # TỔNG KẾT
     # -------------------------------------------------------------
-    print("\n" + "=" * 65)
-    print("  KẾT QUẢ KIỂM THỬ TỔNG THỂ")
-    print("=" * 65)
-    all_pass = all(v == "PASS" for v in results.values())
+    print("\n" + "=" * 68)
+    print("  KẾT QUẢ KIỂM THỬ TỔNG THỂ 8 PIPELINE")
+    print("=" * 68)
+    all_pass = all(v == "PASS" for v in results.values()) and len(results) == 8
     for k, v in results.items():
         print(f"  - {k}: {v}")
-    print("=" * 65)
+    print("=" * 68)
+    print(f"  KẾT LUẬN: {'>>> TẤT CẢ 8 PIPELINE ĐẠT CHUẨN 100% <<<' if all_pass else '>>> CÓ LỖI KIỂM THỬ <<<'}")
+    print("=" * 68)
     
     from datetime import datetime
     report_file = test_work_dir / "TEST_REPORT.json"

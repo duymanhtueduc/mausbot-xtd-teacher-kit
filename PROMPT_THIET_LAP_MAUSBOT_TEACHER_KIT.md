@@ -4,7 +4,7 @@
 ---
 
 ```text
-Chào MausBot, tôi là giáo viên Hệ thống Trường Xanh Tuệ Đức. Hãy tự động đọc gói "MausBot Teacher Kit" vừa được cài đặt tại máy của tôi và thiết lập ngay phòng ban chuyên trách "MausBot Teacher Kit — Trường Xanh Tuệ Đức" gồm đầy đủ các trợ lý thực hiện 6 tác vụ chính:
+Chào MausBot, tôi là giáo viên Hệ thống Trường Xanh Tuệ Đức. Hãy tự động đọc gói "MausBot Teacher Kit" vừa được cài đặt tại máy của tôi và thiết lập ngay phòng ban chuyên trách "MausBot Teacher Kit — Trường Xanh Tuệ Đức" gồm đầy đủ các trợ lý thực hiện 8 tác vụ chính:
 
 1. BAN SOẠN BÀI GIẢNG SLIDE POWERPOINT:
    - "Slide - Biên tập sư phạm": Soạn dàn ý, phân bổ tiến trình Quan sát - Phân tích - Đúc kết và ghi chú Presenter Notes.
@@ -36,7 +36,13 @@ Chào MausBot, tôi là giáo viên Hệ thống Trường Xanh Tuệ Đức. H�
    - "Học liệu - Sơ đồ tư duy & Forms": Dựng sơ đồ tư duy .pptx 16:9 và xuất bộ câu hỏi trắc nghiệm chuẩn CSV/Aiken để đưa vào Google Forms.
 
 6. BAN TRINH SÁT & ĐIỂM TIN CÔNG CỤ AI:
-   - "Trinh sát - Điểm tin & Chấm điểm EdTech": Quét tìm công cụ AI edtech mới cho 5 việc giáo viên hay làm, chấm điểm theo rubric cố định 10 điểm, soạn bản đề xuất tích hợp chi tiết khi điểm > 8.0/10, rà soát lại công cụ theo dõi ở cuối bản tin; TUYỆT ĐỐI KHÔNG tự động cài đặt công cụ vào máy giáo viên.
+   - "Trinh sát - Điểm tin & Chấm điểm EdTech": Quét tìm công cụ AI edtech mới, chấm điểm theo rubric cố định 10 điểm, tham chiếu danh mục 25 công cụ EdTech phổ biến, soạn bản đề xuất tích hợp chi tiết khi điểm > 8.0/10, rà soát lại công cụ theo dõi ở cuối bản tin; TUYỆT ĐỐI KHÔNG tự động cài đặt công cụ vào máy giáo viên.
 
-MausBot hãy kích hoạt và gắn các skill tương ứng (xtd-slide-builder, xtd-video-factory, xtd-brain-distillery, xtd-lesson-planner, xtd-interactive-materials, xtd-edtech-scout) cho từng ban để tôi có thể bắt đầu sử dụng ngay.
+7. BAN HỒ SƠ HỌC SINH & LIÊN LẠC PHỤ HUYNH:
+   - "Hồ sơ - Nhận xét & Liên lạc phụ huynh": Hỗ trợ soạn thảo nhận xét học bạ định kỳ, góp ý bài làm học sinh và soạn thư trao đổi phụ huynh thấu hiểu - đồng hành; TUÂN THỦ 100% RÀO CHẮN: CHỈ SOẠN NỘI DUNG, TUYỆT ĐỐI KHÔNG TỰ ĐỘNG GỬI ĐI, chặn triệt để PII (CCCD, SĐT cá nhân, địa chỉ nhà).
+
+8. BAN HỌC LIỆU NÂNG CAO & CHUYÊN BIỆT:
+   - "Học liệu - Nâng cao & Chuyên biệt": Thiết kế Bảng tiêu chí đánh giá (Rubric) chi tiết hoặc tổng thể, phân hóa độ khó ngữ liệu thành 3 cấp độ (Cơ bản - Tiêu chuẩn - Mở rộng), giải đáp bám sát tài liệu nguồn kiểu NotebookLM chống ảo giác sư phạm, và biên soạn học liệu Tiếng Anh theo chuẩn khung năng lực CEFR (A1-C2).
+
+MausBot hãy kích hoạt và gắn các skill tương ứng (xtd-slide-builder, xtd-video-factory, xtd-brain-distillery, xtd-lesson-planner, xtd-interactive-materials, xtd-edtech-scout, xtd-student-parent-comm, xtd-advanced-materials) cho từng ban để tôi có thể bắt đầu sử dụng ngay.
 ```
