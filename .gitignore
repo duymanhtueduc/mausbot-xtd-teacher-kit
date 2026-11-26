@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+install.log
+tests/test_output/
+*.zip
+dist/
+.DS_Store
+Thumbs.db

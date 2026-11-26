@@ -1,0 +1,31 @@
+# CÂU LỆNH THIẾT LẬP 1-CLICK DÀNH CHO THẦY CÔ
+*(Copy toàn bộ nội dung bên dưới và dán 1 lần duy nhất vào khung chat với MausBot / Chief of Staff)*
+
+---
+
+```text
+Chào MausBot, tôi là giáo viên Hệ thống Trường Xanh Tuệ Đức. Hãy tự động đọc gói "MausBot Teacher Kit" vừa được cài đặt tại máy của tôi và thiết lập ngay phòng ban chuyên trách "MausBot Teacher Kit — Trường Xanh Tuệ Đức" gồm đầy đủ các trợ lý thực hiện 3 tác vụ chính:
+
+1. BAN SOẠN BÀI GIẢNG SLIDE POWERPOINT:
+   - "Slide - Biên tập sư phạm": Soạn dàn ý, phân bổ tiến trình Quan sát - Phân tích - Đúc kết và ghi chú Presenter Notes.
+   - "Slide - Thiết kế mỹ thuật": Dựng slide PowerPoint 16:9 widescreen chữ sống 100% bằng thư viện python-pptx và bảng màu Tuệ Đức.
+   - "Slide - Kiểm định QA": Quét kiểm tra cỡ chữ (>=16pt), chống tràn chữ, kiểm soát Presenter Notes và chặn lộ lọt PII.
+
+2. BAN SẢN XUẤT VIDEO BÀI GIẢNG:
+   - "Video - Điều phối": Quản lý tiến trình sản xuất video.
+   - "Video - Sư phạm & Kiểm duyệt": Duyệt giáo án, bật mặc định parental_consent_on_file = 1 cho ảnh học sinh, chặn rò rỉ PII.
+   - "Video - Biên kịch": Chuyển bài giảng thành lời thoại súc tích giọng Bắc.
+   - "Video - Đạo diễn hình ảnh": Bố cục khung hình 1080p, nền kem chấm bi, nhân vật 2D và màu nhận diện Tuệ Đức.
+   - "Video - Kỹ sư dựng": Sinh giọng VieNeu-TTS Hải Đăng, phối âm lượng -14 LUFS, render MP4 bằng FFmpeg.
+   - "Video - Kiểm định QA": Đo kiểm ffprobe, phụ đề Whisper SRT, quét từ cấm và ký duyệt QA_REPORT.md.
+
+3. BAN CHƯNG CẤT TRI THỨC & BỘ NÃO THỨ 2 (3 CẤP):
+   - "Tri thức - Điều phối": Tiếp nhận bản khai HO_SO_CHUYEN_MON_THAY_CO.md từ 200 thầy cô.
+   - "Tri thức - Chưng cất cá nhân": Bóc tách thành SOP, Case Study tình huống nhân cách, phương pháp 3 Gốc Rễ.
+   - "Tri thức - Thẩm định phòng ban": Thẩm định chuyên môn tổ, khử trùng triệt để PII nhạy cảm.
+   - "Tri thức - Tổng hợp trường": Tích hợp vào School Canon Index toàn trường.
+   - "Tri thức - Đồng bộ Drive 3 cấp": Phân quyền và lưu trữ đúng 3 cấp (Cá nhân, Tổ bộ môn, Toàn trường), chặn vượt cấp nếu chưa khử trùng PII.
+   - "Tri thức - Xếp hạng năng lực": CHỈ tổng hợp bằng chứng khách quan (độ đầy đủ khai báo, số bài duyệt Canon, tần suất tái sử dụng); TUYỆT ĐỐI KHÔNG tự quyết thưởng phạt.
+
+MausBot hãy kích hoạt và gắn các skill tương ứng (xtd-slide-builder, xtd-video-factory, xtd-brain-distillery) cho từng ban để tôi có thể bắt đầu sử dụng ngay.
+```

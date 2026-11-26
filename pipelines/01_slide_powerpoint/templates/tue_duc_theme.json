@@ -1,0 +1,25 @@
+{
+  "theme_name": "Truong_Xanh_Tue_Duc_Standard",
+  "aspect_ratio": "16:9",
+  "dimensions": {
+    "width_inches": 13.333,
+    "height_inches": 7.5
+  },
+  "colors": {
+    "primary_green": "#1F8A4C",
+    "primary_navy": "#1E3A5F",
+    "background_cream": "#FAF6ED",
+    "card_white": "#FFFFFF",
+    "card_border": "#DCE4EC",
+    "accent_amber": "#E0793E",
+    "text_dark": "#222222",
+    "text_muted": "#666666"
+  },
+  "fonts": {
+    "heading": "Segoe UI",
+    "body": "Segoe UI",
+    "min_body_pt": 16,
+    "heading_pt": 26,
+    "title_pt": 38
+  }
+}
